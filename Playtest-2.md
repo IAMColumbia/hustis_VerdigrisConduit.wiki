@@ -14,3 +14,5 @@
 
 ![image](https://github.com/user-attachments/assets/ecd954d1-8a59-4061-9fb4-a99cd4269b9e)
 
+# Process
+The main thing that I iterated on for this playtest was adjusting the space in a way that didn't overly impede the flow of movement. A big point of feedback from the first playtest was that areas - especially the lower floor - felt too cramped or were had to maneuver. Originally I ran with the pipes theme a bit too hard. So I ended up cutting out a lot of pipes to make more space, and/or made the pipes significantly thinner so as to retain the idea of "pipe" without sacrificing space and flow.
